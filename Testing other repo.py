@@ -1,0 +1,1 @@
+print("created another repository and inserted gitignore in new repo root. Also created a file named testing other repo py")
